@@ -41,12 +41,22 @@ versions:
   also_caused_by:
   - code: '47677'
     key: V09ZL000081
+- date: 2009-10-20
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '49208'
+    key: V09SG000116
+  also_caused_by:
+  - code: '48472'
+    key: V09ZL000082
 version_date:
-  kaz: 2009-08-27
-  rus: 2009-08-27
+  kaz: 2009-10-20
+  rus: 2009-10-20
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/43299/kaz/27.08.2009
-  rus: https://zan.gov.kz/client/#!/doc/43299/rus/27.08.2009
+  kaz: https://zan.gov.kz/client/#!/doc/43299/kaz/20.10.2009
+  rus: https://zan.gov.kz/client/#!/doc/43299/rus/20.10.2009
 caused_by:
   code: '49208'
   key: V09SG000116
