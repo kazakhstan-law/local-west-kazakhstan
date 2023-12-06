@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/185070/kaz/11.08.2023
   rus: https://zan.gov.kz/client/#!/doc/185070/rus/11.08.2023
+repealed_on: 2023-12-25
+repealed_by:
+  code: '189783'
+  key: G23ZA00069M
+  requisite: Решение Уральского городского маслихата Западно-Казахстанской области от 6 декабря 2023 года № 6-9
+  title:
+    rus: О признании утратившим силу решения Уральского городского маслихата
+    kaz: Орал қалалық мәслихаты шешімінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/189783/rus
