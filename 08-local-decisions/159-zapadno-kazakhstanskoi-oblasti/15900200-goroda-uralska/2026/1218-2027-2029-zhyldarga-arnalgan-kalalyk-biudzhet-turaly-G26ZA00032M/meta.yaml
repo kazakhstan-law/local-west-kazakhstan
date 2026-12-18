@@ -1,0 +1,25 @@
+key: G26ZA00032M
+akn: /akn/kz/act/2026-12-18/G26ZA00032M
+act_code: '234538'
+requisite: Решение Уральского городского маслихата Западно-Казахстанской области от 18 декабря 2026 года № 3-2
+title:
+  rus: 2027-2029 жылдарға арналған қалалық бюджет туралы
+  kaz: О городском бюджете на 2027-2029 годы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-18
+in_force_from: 2027-01-01
+approved_by:
+- '159002000002'
+versions:
+- date: 2026-12-18
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-18
+  rus: 2026-12-18
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234538/kaz/18.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234538/rus/18.12.2026
